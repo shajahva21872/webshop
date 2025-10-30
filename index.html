@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Minh Trường Store</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="logo">Minh Trường Store</div>
+      <div class="search">
+        <input id="search-input" placeholder="Bạn tìm sản phẩm gì..." />
+      </div>
+      <nav class="main-nav">
+        <button id="menu-toggle" class="hamburger">☰</button>
+        <ul id="nav-links" class="nav-links">
+          <li><a href="index.html">Trang chủ</a></li>
+          <li><a href="shop.html">Shop</a></li>
+          <li><a href="cart.html">Giỏ hàng</a></li>
+          <li><a href="checkout.html">Thanh toán</a></li>
+          <li><a href="contact.html">Liên hệ</a></li>
+          <li><a href="login.html">Đăng nhập</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- banner -->
+  <section class="hero">
+    <img src="images/banner.jpg" alt="Banner">
+  </section>
+
+  <main class="container">
+    <!-- Top sản phẩm nổi bật -->
+    <section class="section">
+      <h2 class="section-title">TOP SẢN PHẨM NỔI BẬT</h2>
+      <div id="featured-grid" class="products-grid"></div>
+    </section>
+
+    <!-- categories -->
+    <section class="section">
+      <h2 class="section-title">QUẦN ÁO THỜI TRANG</h2>
+      <div id="cat-clothes" class="products-grid"></div>
+    </section>
+
+    <section class="section">
+      <h2 class="section-title">TÚI XÁCH ĐẸP</h2>
+      <div id="cat-bags" class="products-grid"></div>
+    </section>
+
+    <section class="section">
+      <h2 class="section-title">PHỤ KIỆN KÈM THEO</h2>
+      <div id="cat-accessories" class="products-grid"></div>
+    </section>
+
+    <!-- news -->
+    <section class="section news-section">
+      <h2 class="section-title">TIN TỨC</h2>
+      <div class="news-grid">
+        <article class="news-card">
+          <img src="images/news1.jpg" alt="">
+          <h3>Chiếc áo lừng danh ...</h3>
+          <time>03-11-2020</time>
+        </article>
+        <article class="news-card">
+          <img src="images/news2.jpg" alt="">
+          <h3>Mách chị em cách biến tấu ...</h3>
+          <time>03-11-2020</time>
+        </article>
+      </div>
+    </section>
+
+    <!-- brands -->
+    <section class="section brands">
+      <h2 class="section-title">DANH SÁCH THƯƠNG HIỆU NỔI BẬT</h2>
+      <div class="brands-row">
+        <img src="images/brand1.png" alt="">
+        <img src="images/brand2.png" alt="">
+        <img src="images/brand3.png" alt="">
+        <img src="images/brand4.png" alt="">
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-left">
+        <p>Gọi mua hàng: <strong>090.635.1080</strong></p>
+        <p>Email: minhtruong@example.com</p>
+      </div>
+      <div class="footer-right">
+        <p>&copy; 2025 Minh Trường Store</p>
+      </div>
+    </div>
+  </footer>
+
+<script src="script.js"></script>
+</body>
+</html>

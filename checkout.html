@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Thanh toán - Minh Trường Store</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="logo">Minh Trường Store</div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="section">
+      <h2 class="section-title">THANH TOÁN</h2>
+      <form id="checkout-form" class="checkout-form">
+        <label>Họ và tên</label>
+        <input name="customer" required>
+        <label>Số điện thoại</label>
+        <input name="phone" required>
+        <label>Địa chỉ</label>
+        <textarea name="address" rows="3" required></textarea>
+        <div id="checkout-summary"></div>
+        <button class="btn" type="submit">Xác nhận đơn hàng</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; 2025 Minh Trường Store</p>
+    </div>
+  </footer>
+
+<script src="script.js"></script>
+</body>
+</html>

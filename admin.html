@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Admin - Minh Trường Store</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="logo">Minh Trường Store - Admin</div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="section">
+      <h2 class="section-title">Quản lý sản phẩm</h2>
+      <form id="add-product-form" class="product-form">
+        <input name="name" placeholder="Tên sản phẩm" required>
+        <input name="price" placeholder="Giá (VNĐ)" type="number" required>
+        <input name="price_old" placeholder="Giá cũ (nếu có)" type="number">
+        <input name="img" placeholder="Tên file ảnh (images/...)" required>
+        <input name="category" placeholder="Danh mục">
+        <label><input type="checkbox" name="is_featured"> Nổi bật</label>
+        <button class="btn" type="submit">Thêm sản phẩm</button>
+      </form>
+
+      <div id="admin-products-list"></div>
+    </section>
+
+    <section class="section">
+      <h2 class="section-title">Đơn hàng</h2>
+      <div id="admin-orders-list"></div>
+    </section>
+  </main>
+
+<script src="admin.js"></script>
+</body>
+</html>
